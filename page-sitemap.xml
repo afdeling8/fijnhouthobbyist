@@ -2,7 +2,7 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>/</loc>
-		<lastmod>2026-07-16T16:20:53+00:00</lastmod>
+		<lastmod>2026-07-18T14:45:39+00:00</lastmod>
 		<image:image>
 			<image:loc>/wp-content/uploads/2025/12/LignoStoneFinalB.png</image:loc>
 		</image:image>
@@ -53,8 +53,204 @@
 		</image:image>
 	</url>
 	<url>
+		<loc>/klussen/</loc>
+		<lastmod>2026-08-04T20:16:41+00:00</lastmod>
+		<image:image>
+			<image:loc>/wp-content/uploads/2025/12/LignoStoneFinalB.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/05/20260502_173215-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2025/12/20251118_203547-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230507_123250-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2025/12/LignoStoneFinalB.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2025/12/ChatGPT-Image-Dec-28-2025-04_49_40-PM-min.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2025/12/20251118_203547-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20250923_175357-min-scaled.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>/klussen/klussen-roeren/</loc>
+		<lastmod>2026-08-04T20:01:45+00:00</lastmod>
+		<image:image>
+			<image:loc>/wp-content/uploads/2025/12/20240421_164015-min-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230507_123231-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20251109_195225-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/Afbeelding-van-Frank-Teurlings.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>/klussen/klussen-roeren/roer-grundel-6-65-2/</loc>
+		<lastmod>2026-08-04T20:00:44+00:00</lastmod>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230129_111654-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230122_123345-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230122_132536-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230120_224346-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230122_152342-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230122_161551-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230129_143147-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230129_183551-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230319_160821-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230402_192233-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230407_134214-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230507_123231-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230410_140902-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20230507_123250-min-scaled.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>/klussen/klussen-roeren/roer-grundel-6-65/</loc>
+		<lastmod>2026-08-04T19:58:47+00:00</lastmod>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20200926_102143-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/Afbeelding-van-Frank-Teurlings.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20200926_102202-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20210109_123306-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20210206_174006-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20210103_151736-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20210213_130420-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20210210_204328-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20210209_142821-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20210307_170333-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20210209_141741-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20210213_161039-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20210213_211755-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20210320_101623-1-scaled.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>/klussen/klussen-vergulden/</loc>
+		<lastmod>2026-07-27T20:18:06+00:00</lastmod>
+		<image:image>
+			<image:loc>/wp-content/uploads/2025/12/20250401_072903-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20240326_081631-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/DSC_1533-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/DSC_1631-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/05/20200216_173614-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/05/20260424_081211-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/05/20260502_173215-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/05/20220206_180328-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20200314_091917-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20200306_205709-scaled.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>/klussen/klussen-vergulden/naambord-winkel/</loc>
+		<lastmod>2026-07-27T20:16:59+00:00</lastmod>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20200306_205709-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20200306_205738-scaled.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>/klussen/klussen-scheepstimmerwerk/vlaggenstokknop-gezel/</loc>
+		<lastmod>2026-07-27T19:54:44+00:00</lastmod>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20200308_155758-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20200308_131459-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20200314_091917-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20200308_132446-1-scaled.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
 		<loc>/contact-2/</loc>
-		<lastmod>2026-07-16T16:46:39+00:00</lastmod>
+		<lastmod>2026-07-18T13:51:42+00:00</lastmod>
 	</url>
 	<url>
 		<loc>/klussen/klussen-scheepstimmerwerk/schuifluik-2/</loc>
@@ -63,19 +259,19 @@
 			<image:loc>/wp-content/uploads/2026/01/20200328_110624-1-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20200202_123254-1-scaled-e1768730039397.jpg</image:loc>
+			<image:loc>/wp-content/uploads/2026/01/20200202_123254-1-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20200202_201232-1-scaled-e1768730071746.jpg</image:loc>
+			<image:loc>/wp-content/uploads/2026/01/20200202_201232-1-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20200202_212133-1-scaled-e1768730085346.jpg</image:loc>
+			<image:loc>/wp-content/uploads/2026/01/20200202_212133-1-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20200205_212509-1-scaled-e1768730003518.jpg</image:loc>
+			<image:loc>/wp-content/uploads/2026/01/20200205_212509-1-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20200209_185218-1-scaled-e1768730024857.jpg</image:loc>
+			<image:loc>/wp-content/uploads/2026/01/20200209_185218-1-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>/wp-content/uploads/2026/01/20200322_172031-1-scaled.jpg</image:loc>
@@ -410,34 +606,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc>/klussen/klussen-vergulden/</loc>
-		<lastmod>2026-05-10T10:28:55+00:00</lastmod>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/12/20250401_072903-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20240326_081631-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/DSC_1533-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/DSC_1631-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/05/20200216_173614-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/05/20260424_081211-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/05/20260502_173215-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/05/20220206_180328-scaled.jpg</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc>/klussen/klussen-vergulden/naambord/</loc>
 		<lastmod>2026-05-10T10:26:38+00:00</lastmod>
 		<image:image>
@@ -450,7 +618,7 @@
 			<image:loc>/wp-content/uploads/2026/05/20220130_103050-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/05/20220116_203213-scaled-e1778408664466.jpg</image:loc>
+			<image:loc>/wp-content/uploads/2026/05/20220116_203213-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>/wp-content/uploads/2026/05/20220206_180319-scaled.jpg</image:loc>
@@ -479,10 +647,10 @@
 		<loc>/klussen-werkplaats/naamborden-tienex/</loc>
 		<lastmod>2026-05-10T09:52:33+00:00</lastmod>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/05/20251130_170149-scaled-e1778403405682.jpg</image:loc>
+			<image:loc>/wp-content/uploads/2026/05/20251130_170149-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/05/20251226_135854-scaled-e1778403386791.jpg</image:loc>
+			<image:loc>/wp-content/uploads/2026/05/20251226_135854-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>/wp-content/uploads/2026/05/20251221_200655-scaled.jpg</image:loc>
@@ -494,7 +662,7 @@
 			<image:loc>/wp-content/uploads/2026/05/20251231_150003-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/05/20260418_090101-scaled-e1778403363440.jpg</image:loc>
+			<image:loc>/wp-content/uploads/2026/05/20260418_090101-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>/wp-content/uploads/2026/05/20260424_081211-scaled.jpg</image:loc>
@@ -628,7 +796,7 @@
 			<image:loc>/wp-content/uploads/2026/01/DSC_1137-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/DSC_1136-scaled-e1768730899452.jpg</image:loc>
+			<image:loc>/wp-content/uploads/2026/01/DSC_1136-scaled.jpg</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -816,7 +984,7 @@
 			<image:loc>/wp-content/uploads/2026/01/20220918_155941-min-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20220928_222512-min-scaled-e1767540855991.jpg</image:loc>
+			<image:loc>/wp-content/uploads/2026/01/20220928_222512-min-scaled.jpg</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -861,65 +1029,6 @@
 		</image:image>
 		<image:image>
 			<image:loc>/wp-content/uploads/2026/01/20230412_185153-scaled.jpg</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>/klussen/klussen-roeren/roer-grundel-6-65/</loc>
-		<lastmod>2026-01-03T15:27:32+00:00</lastmod>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230129_111654-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230122_123345-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230122_132536-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230120_224346-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230122_152342-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230122_161551-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230129_143147-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230129_183551-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230319_160821-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230402_192233-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230407_134214-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230507_123231-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230410_140902-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230507_123250-min-scaled.jpg</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>/klussen/klussen-roeren/</loc>
-		<lastmod>2026-01-03T15:25:20+00:00</lastmod>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/12/20240421_164015-min-1-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20230507_123231-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20251109_195225-min-scaled.jpg</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -1102,7 +1211,7 @@
 			<image:loc>/wp-content/uploads/2026/01/20240113_1604262-min-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20240113_160426-min-scaled-e1767301458364.jpg</image:loc>
+			<image:loc>/wp-content/uploads/2026/01/20240113_160426-min-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>/wp-content/uploads/2026/01/20240320_163726-min-scaled.jpg</image:loc>
@@ -1429,34 +1538,6 @@
 		</image:image>
 		<image:image>
 			<image:loc>/wp-content/uploads/2025/12/ChatGPT-Image-Dec-28-2025-04_49_40-PM-min.jpg</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>/klussen/</loc>
-		<lastmod>2025-12-28T21:22:10+00:00</lastmod>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/12/LignoStoneFinalB.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/12/ChatGPT-Image-Dec-28-2025-04_49_40-PM-min.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/12/20251118_203547-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/12/ChatGPT-Image-Dec-28-2025-04_54_56-PM-min.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/12/LignoStoneFinalB.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/12/ChatGPT-Image-Dec-28-2025-04_49_40-PM-min.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/12/20251118_203547-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/12/ChatGPT-Image-Dec-28-2025-04_54_56-PM-min.jpg</image:loc>
 		</image:image>
 	</url>
 	<url>

@@ -118,7 +118,7 @@
 								This KML file contains <xsl:value-of select="count(kml:kml/kml:Document/kml:Folder/kml:Placemark)"/> Locations.
 							</p>
 							<p class="expl">
-								<a href="/sitemap_index.xml">&#8592; sitemap Index</a>							</p>
+								<a href="http://fijnhouthobbyist.local/sitemap_index.xml">&#8592; sitemap Index</a>							</p>
 							<table id="sitemap" cellpadding="3">
 								<thead>
 									<tr>
@@ -170,7 +170,7 @@
 									Deze XML sitemap is gegenereerd door <a href="https://rankmath.com/" target="_blank">Rank Math WordPress SEO Plugin</a>. Het is wat zoek machines zoals Google gebruiken om berichten/pagina's/producten/afbeeldingen/archieven op uw site te crawlen en opnieuw te crawlen.								</p>
 							
 							<p>
-								Leer meer over <a href="http://sitemaps.org/" target="_blank">XML sitemaps</a>.							</p>
+								Leer meer over <a href="http://sitemaps.org" target="_blank">XML sitemaps</a>.							</p>
 
 						</div>
 
@@ -213,7 +213,7 @@
 									Deze XML sitemap bevat <strong><xsl:value-of select="count(sitemap:urlset/sitemap:url)"/></strong> URL's.								</p>
 
 								<p class="expl">
-									<a href="/sitemap_index.xml">&#8592; sitemap Index</a>								</p>
+									<a href="http://fijnhouthobbyist.local/sitemap_index.xml">&#8592; sitemap Index</a>								</p>
 
 								<table id="sitemap" cellpadding="3">
 
