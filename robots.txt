@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /wp-admin/
 Allow: /wp-admin/admin-ajax.php
 
-Sitemap: http://fijnhouthobbyist.local/sitemap_index.xml
+Sitemap: https://fijnhouthobbyist.nl/sitemap_index.xml
