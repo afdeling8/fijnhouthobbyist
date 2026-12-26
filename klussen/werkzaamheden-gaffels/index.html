@@ -175,6 +175,14 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 .wp-block-gallery.fh-tekeningen figure.wp-block-image img{width:100%!important;height:100%!important;object-fit:contain!important}
 .wp-block-gallery.fh-tekeningen figure.wp-block-image:before{display:none!important}
 .wp-block-gallery.fh-tekeningen figure.wp-block-image figcaption{position:static!important;background:#f6f2ec!important;color:#291c0e!important;text-shadow:none!important;padding:10px 12px!important;font-size:15px!important;text-align:center;max-height:none!important;-webkit-mask:none;mask:none}
+/* telefoon en tablet: naam op één regel, paginatitel ruim onder de kop */
+@media (max-width:1024px){
+.fh-logo #mobile-header .site-title{white-space:nowrap;font-size:clamp(17px,5.4vw,26px)!important;line-height:1.2}
+.fh-logo #mobile-header .site-branding a.brand{flex-wrap:nowrap;align-items:center}
+.fh-logo #mobile-header .site-branding .site-title-wrap{min-width:0}
+.fh-logo:not(.home):not(.page-id-2916) .entry-content>.kb-row-layout-wrap:first-child>.kt-row-column-wrap{padding-top:clamp(170px,32vw,320px)!important}
+}
+@media (max-width:767px){.page-id-1444 .entry-content>.kb-row-layout-wrap:not(:first-child)>.kt-row-column-wrap{padding-left:20px!important;padding-right:20px!important}}
 /* afsluiter */
 .fh-slot{background-size:cover;background-position:center;text-align:center;color:#fff;padding:90px 24px}
 .fh-slot hr{width:120px;margin:0 auto 18px;border:0;border-top:2px solid #b38944;background:none}
