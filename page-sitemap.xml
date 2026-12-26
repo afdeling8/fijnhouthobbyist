@@ -2,7 +2,7 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>/</loc>
-		<lastmod>2026-09-13T08:59:09+00:00</lastmod>
+		<lastmod>2026-12-26T10:29:48+00:00</lastmod>
 		<image:image>
 			<image:loc>/wp-content/uploads/2025/12/LignoStoneFinalB.png</image:loc>
 		</image:image>
@@ -49,7 +49,75 @@
 			<image:loc>/wp-content/uploads/2026/01/20251019_150602-min-scaled.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/07/20251231_100718-2-scaled.jpg</image:loc>
+			<image:loc>/wp-content/uploads/2026/12/20260923_222435-1-scaled.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>/klussen/klussen-scheepstimmerwerk/mastwortel-zuiderzee/</loc>
+		<lastmod>2026-12-26T10:42:50+00:00</lastmod>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/12/20260808_150645-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/12/20260809_111825-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/12/20260809_122329-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/12/20260809_205332-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/12/20260912_161053-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/12/20260912_165629-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/12/20260913_185311-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/12/20260914_214235-1-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/12/20260923_222435-1-scaled.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>/projecten/klussen-vergulden/</loc>
+		<lastmod>2026-12-26T10:38:03+00:00</lastmod>
+		<image:image>
+			<image:loc>/wp-content/uploads/2025/12/20250401_072903-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/20240326_081631-min-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/DSC_1533-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/01/DSC_1631-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/05/20200216_173614-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/05/20260424_081211-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/05/20260502_173215-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/05/20220206_180328-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20200314_091917-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/07/20200306_205709-scaled.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/12/20260923_222435-1-scaled.jpg</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -511,40 +579,6 @@
 		</image:image>
 		<image:image>
 			<image:loc>/wp-content/uploads/2025/12/20250511_212320-min-scaled.jpg</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>/projecten/klussen-vergulden/</loc>
-		<lastmod>2026-09-13T14:42:04+00:00</lastmod>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/12/20250401_072903-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/20240326_081631-min-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/DSC_1533-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/01/DSC_1631-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/05/20200216_173614-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/05/20260424_081211-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/05/20260502_173215-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/05/20220206_180328-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/07/20200314_091917-scaled.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/07/20200306_205709-scaled.jpg</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -1816,11 +1850,7 @@
 		<lastmod>2025-12-26T14:59:02+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/my-account/</loc>
-		<lastmod>2022-01-11T17:40:36+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/checkout/</loc>
+		<loc>/shop/</loc>
 		<lastmod>2022-01-11T17:40:36+00:00</lastmod>
 	</url>
 	<url>
@@ -1828,7 +1858,11 @@
 		<lastmod>2022-01-11T17:40:36+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/shop/</loc>
+		<loc>/checkout/</loc>
+		<lastmod>2022-01-11T17:40:36+00:00</lastmod>
+	</url>
+	<url>
+		<loc>/my-account/</loc>
 		<lastmod>2022-01-11T17:40:36+00:00</lastmod>
 	</url>
 	<url>
